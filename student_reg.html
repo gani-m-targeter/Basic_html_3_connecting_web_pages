@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Regestration Form</h1>
+    <hr>
+    <p>Please fill in all the details carefully. Fields marked with * are required.</p>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label>First Name*:</label>
+        <input type="text" placeholder="Enter your First name" required>
+        <label>Last Name*:</label>
+        <input type="text" placeholder="Enter your Last name" required>
+        <br>
+        <br>
+        <label>Date of Birth</label>
+        <input type="date" required>
+        <br><br>
+        <label >Gender*:</label>
+        <input type="radio" required>Male 
+        <input type="radio" required> Female
+        <input type="radio" required> Other
+        <br><br>
+        <label for="">Phone Number</label>
+        <input type="number" placeholder="e.g.988754323" required>
+        <br>
+        <br>
+        <label>Email Address</label>
+        <input type="email" placeholder="student@email.com" required>
+        </fieldset>
+    </form>
+    <br><br>
+    <form>
+        <fieldset>
+            <legend>Academic Information</legend>
+            <label>Course</label>
+            <select>
+                <option>Select your course </option>
+                <option value="Cse">Cse</option>
+                <option value="IS">Is</option>
+                <option value="Civel">Civel</option>
+            </select>
+            <br>
+            <br>
+            <label>Year of addmission</label>
+            <input type="text" value="2024" >
+            <br>
+            <br>
+            <label>Subjects Enrolled</label>
+            <br>
+            <input type="checkbox">Mathematics<br>
+            <input type="checkbox">Physics<br>
+            <input type="checkbox">Computer Science<br>
+            <input type="checkbox">English
+        </fieldset>
+    </form>
+    <br><br>
+    <form>
+        <fieldset>
+            <legend>Address</legend>
+            <label>Address*</label><br>>
+            <textarea placeholder="enter yur full adddress" aria-setsize="100px"></textarea>
+            <br><br>
+            <label>City:</label>
+            <input type="text">
+            <label>Pin Code:</label>
+            <input type="number" maxlength="7">
+        </fieldset>
+    </form>
+
+    <input type="checkbox" >I agree to the terms and conditions
+    <br>
+    <br>
+    <button>regester now</button>
+    <button>Clear form</button>
+</body>
+</html>
